@@ -1,0 +1,75 @@
+{
+  "Index": {
+    "title": "Dr. Jameel Alqahtani | Official Website",
+    "description": "The Official Website of the Saudi Artist, Director, and Writer Dr. Jameel Alqahtani."
+  },
+  "Hero": {
+    "name": "Dr. Jameel Alqahtani",
+    "quote": "Art is a human message, and theater is the only place where feelings cannot be faked.",
+    "subtitle": "Welcome to the official website of the Saudi artist, director and writer, Dr. Jamil bin Ahmed Al-Qahtani, the first Saudi artist and director to be a member of the International Arab World Union. A career spanning decades of creativity between the stage, the silver screen, and experimental cinema."
+  },
+  "About": {
+    "title": "Biography",
+    "content": "Born in Medina on December 29, 1958. His artistic taste was shaped by authentic Hijazi folk arts like 'Al-Darah' and 'Al-Majrour'. Started in school theater and radio. Graduated from Imam Muhammad bin Saud Islamic University in 2002, blending innate talent with academic study. Known as a 'Comprehensive Artist' (actor, writer, director) and founder of the 'Fursan Al-Madinah' theatrical troupe, creating massive national operettas."
+  },
+  "Vision": {
+    "title": "Artistic Vision",
+    "description": "Believes theater is an 'addiction' and absolute human honesty. Leans toward experimental theater and 'Pantomime' (mime acting), believing body language and silence possess universal expressive power beyond linguistic borders."
+  },
+  "Portfolio": {
+    "title": "Artistic Works",
+    "categories": {
+      "tv": "TV & Drama",
+      "theater": "Theater",
+      "cinema": "Cinema",
+      "radio": "Radio"
+    },
+    "works": {
+      "tv": [
+        "Jedu Hamdan Series (Ramadan 2026)",
+        "Tash Ma Tash (Parts 14 & 18)",
+        "Romana (Abu Hilal) with Hayat Al-Fahad",
+        "Various Series (No Filter, Al-Maqtar, The Ghost, Kulluna Ayal Qurayyah, Bayni wa Baynak)",
+        "Taj Al-Qiyam (Educational Series)"
+      ],
+      "theater": [
+        "Jaws (1991)",
+        "Min Al-Sarih Ya Sada (2000)",
+        "Trip to New York (1997)",
+        "Katkat, Katkut and the Angry Fox (1999)",
+        "The Stranger, the Captain and the Wooden Legs"
+      ],
+      "cinema": [
+        "Mr. Jimmy (1 & 2)",
+        "The Kidnapping",
+        "The Professor (Parts 1 & 2) & Tears of Injustice",
+        "YouTube Short: Majaneen"
+      ],
+      "radio": [
+        "Me, You and Only (2006)"
+      ]
+    }
+  },
+  "Awards": {
+    "title": "Awards & Honors",
+    "list": [
+      "Arab World Union Membership (2022) - First Saudi actor/director to receive this.",
+      "Best Actor Award - Janadriyah Festival (2000) for 'Min Al-Sarih Ya Sada'.",
+      "Royal Honors from Prince Abdul Majeed bin Abdul Aziz (1998).",
+      "Royal Honors from Prince Muqrin bin Abdul Aziz (2001-2002).",
+      "Royal Honors from Prince Abdul Aziz bin Majid (2009-2010).",
+      "International Card in Theater Directing."
+    ]
+  },
+  "Footer": {
+    "rights": "All Rights Reserved",
+    "follow": "Follow Me"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "works": "Works",
+    "awards": "Awards",
+    "vision": "Vision"
+  }
+}
